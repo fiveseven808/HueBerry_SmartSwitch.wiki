@@ -1,9 +1,10 @@
 * [Home](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki)
 * [Getting Started](https://github.com/fiveseven808/HueBerry_SmartSwitch/blob/master/Dev_setup.md)
+ * [hueBerry Pinouts](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/Pinouts.md
 * [How it Works](https://github.com/fiveseven808/HueBerry_SmartSwitch/blob/master/Dev_setup.md)
 * [How To Use](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/How-To-Use)
 * [Scene Creation](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/Scene-Creation)
- * [How to Edit Scene Names in Windows](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/How-to-edit-Scene-names)
+ * [How to Edit Scene Names in Windows](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/How-to-edit-Scene-names.md)
 * [Settings Menu](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/Settings-Menu)
 * [Easter Eggs](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/Easter-Eggs)
 * [FAQ](https://github.com/fiveseven808/HueBerry_SmartSwitch/wiki/FAQ)
